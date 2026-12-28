@@ -3,16 +3,12 @@ services:
     build:
       context: ..
       dockerfile: 2_03-10/Dockerfile.frontend
-    ports:
-    - "5001:5001"
     container_name: frontend
 
   backend:
     build:
       context: ..
       dockerfile: 2_03-10/Dockerfile.backend
-    ports:
-    - "8080:8080"
     container_name: backend
     environment:
       - REQUEST_ORIGIN=http://localhost:8000
